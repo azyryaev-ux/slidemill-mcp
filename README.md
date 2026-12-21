@@ -1,6 +1,6 @@
 # Slidemill MCP server: make TikTok slideshows and Instagram carousels from your AI agent
 
-[Slidemill](https://slidemill.co) writes, designs and posts TikTok slideshows and Instagram carousels for businesses. Its MCP server lets an AI agent such as Claude, ChatGPT, Cursor or Codex build and edit slideshows in your Slidemill workspace: you ask in plain words, the agent does the work, and the result appears in your Slidemill editor.
+[Slidemill](https://slidemill.co): Slidemill is an AI TikTok slideshow maker for businesses, founders and creators: it writes, designs and posts TikTok slideshows and Instagram carousels about your product. Its MCP server lets an AI agent such as Claude, ChatGPT, Cursor or Codex build and edit slideshows in your Slidemill workspace: you ask in plain words, the agent does the work, and the result appears in your Slidemill editor.
 
 This repository is the documentation for that server. The server itself is hosted by Slidemill; there is nothing to install or run.
 
